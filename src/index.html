@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__SCRIPT_HASH__'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Hidden Secrets · Room check</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath fill='%23265a45' d='M2 34V18a16 16 0 1 1 32 0v16H22l-2-10a6 6 0 1 0-4 0l-2 10Z'/%3E%3C/svg%3E">
+  <style>/* FONT_FACES */
+/* STYLE */</style>
+</head>
+<body>
+  <a href="#main" class="sr-only skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap mast">
+      <a class="brand" href="#room" aria-label="Hidden Secrets, room check">
+        <svg width="39" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M2 37V19a16 16 0 1 1 32 0v18H21l-1.8-11a6.1 6.1 0 1 0-5.2 0L12 37Z" fill="currentColor"/>
+          <path d="M32 0c.8 5.6 2.4 7.3 8 8-5.6.8-7.2 2.5-8 8-.7-5.5-2.4-7.2-8-8 5.6-.7 7.3-2.4 8-8Z" fill="var(--gold)" stroke="var(--ground)" stroke-width="1.4"/>
+        </svg>Hidden Secrets
+      </a>
+      <nav aria-label="Workspace">
+        <a href="#room" data-page="room"><i data-icon="home"></i>Room check</a>
+        <a href="#devices" data-page="devices"><i data-icon="wifi"></i>Devices</a>
+        <a href="#report" data-page="report"><i data-icon="report"></i>My report</a>
+      </nav>
+      <div class="tools">
+        <button class="bare help" data-act="guide"><i data-icon="book"></i><span>Quick guide</span></button>
+        <span class="divide"></span>
+        <button class="square" id="theme" aria-label="Switch to dark mode" data-act="theme"><i data-icon="moon"></i></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="wrap">
+    <noscript>This offline app needs JavaScript. Open this file in a browser that allows scripts.</noscript>
+    <section id="room" hidden>
+      <div class="intro">
+        <div><h1>Let’s look <em>around.</em></h1><p>Pick a numbered spot to see where a camera could be hidden.</p></div>
+        <div class="selectbox" id="room-select"><i data-icon="bed"></i><select id="room-kind" aria-label="Choose a room"><option value="bedroom">Bedroom</option><option value="living">Living room</option><option value="bathroom">Bathroom</option></select><i data-icon="down"></i></div>
+      </div>
+      <div class="split">
+        <div class="figure" id="figure" data-kind="bedroom" role="group" aria-label="Bedroom illustration">
+          <div class="canvas"><!-- ROOM_SVG -->
+          <div id="spots"></div></div>
+        </div>
+        <section class="checklist panel" aria-labelledby="list-title">
+          <div class="checkhead"><h2 id="list-title">Your checklist</h2><span id="tally"></span></div>
+          <div class="meter" aria-hidden="true"></div>
+          <div id="list"></div>
+        </section>
+      </div>
+      <div class="ribbon">
+        <div class="tile-icon"><i data-icon="wifi"></i></div>
+        <div><h2>What’s on your Wi-Fi?</h2><p>Review a device list for names and details that could point to a camera.</p></div>
+        <a class="btn border" href="#devices">Check devices <i data-icon="arrow"></i></a>
+      </div>
+      <p id="hint" class="hint">A room check can miss hidden cameras. If you feel unsafe, leave first.</p>
+    </section>
+    <section id="devices" hidden></section>
+    <section id="report" hidden></section>
+  </main>
+  <footer class="wrap"><span><i data-icon="lock"></i>No uploads <span class="long">· Save your report before you close it</span></span><button data-act="clear" class="bare"><i data-icon="trash"></i>Clear session</button></footer>
+  <div role="status" class="sr-only" id="announce"></div>
+  <dialog aria-labelledby="modal-title"><div id="modal"></div></dialog>
+  <template id="windows"></template>
+  <!-- FONT_NOTICES -->
+  <script>/* SCRIPT */</script>
+</body>
+</html>

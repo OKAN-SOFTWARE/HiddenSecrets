@@ -1,0 +1,30 @@
+Hidden Secrets
+A quick room and device check
+
+If you just want to see how it works, open HiddenSecrets.html.
+It opens in your browser. You don't have to install anything.
+
+  1. Pick the room you're in.
+  2. Tap a number and look at that part of the room.
+  3. Mark what you've checked. Skip anything that isn't there.
+  4. Want to come back to something? Flag it and leave yourself a note.
+  5. Open My report and save a copy before you close or reload the tab.
+
+Want to check devices too?
+
+Open Devices and try Show example first. Those three devices are made up.
+Leave the sample to paste a list from your own router or add one name.
+
+On Windows, you can also start with Windows Check.cmd. Extract the whole
+ZIP first. Press Y if you have permission to review the network. A new tab
+will open with a partial list your PC remembers. Leave the small window
+open for a minute so it can delete the temporary file.
+
+If Windows blocks that helper, leave your settings alone. The HTML file
+works on its own. There's a Quick guide at the top of the app.
+
+A device name is a clue. It can't tell you who's recording or where a
+device is. A camera that saves to a memory card might never show up.
+If you feel unsafe, leave first. Don't touch wiring or safety equipment.
+
+For the longer walkthrough, open docs/GUIDE.md in a text editor.

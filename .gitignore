@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
+*.log
+HiddenSecrets-*report.txt
+*.fixture
+test-results/
+playwright-report/

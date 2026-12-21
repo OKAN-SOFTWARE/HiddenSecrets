@@ -1,0 +1,30 @@
+const icons = {
+  home: "M3 10l9-7 9 7v10H15v-7H9v7H3Z",
+  wifi: "M2 8q10-9 20 0M5.5 12q6.5-6 13 0M9 16q3-3 6 0M11.9 20h.2",
+  report: "M14 3H5v18h14V8Zm0 0v5h5M8.5 12h7m-7 4h5",
+  book: "M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14",
+  moon: "M20.6 14.1A9 9 0 0 1 9.9 3.4 9 9 0 1 0 20.6 14.1Z",
+  sun: "M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5",
+  bed: "M3 19v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M5 10V5h14v5M12 5v5m-9 6h18",
+  bath: "M2 12h20M4 12v2q0 5 5 5h6q5 0 5-5v-2M5 11V5a2 2 0 0 1 4 0m-2 1h4M8 19l-1 2m9-2 1 2",
+  sofa: "M5 11V8q0-3 3-3h8q3 0 3 3v3M3 17v-4a2 2 0 1 1 4 0v1h10v-1a2 2 0 1 1 4 0v4q0 1-2 1H5q-2 0-2-1M5 18v2m14-2v2",
+  down: "M6 9l6 6 6-6", up: "M6 15l6-6 6 6", right: "M9 6l6 6-6 6",
+  arrow: "M4 12H20M13 5l7 7-7 7", check: "M4.5 12.5l5 5 10-11",
+  flag: "M5 21V4c5-4 9 4 15 0v10c-6 4-10-4-15 0",
+  lock: "M5 10h14v11H5ZM8 10V7a4 4 0 1 1 8 0v3m-4 5v2",
+  trash: "M4 6h16M9 6V3h6v3m3 0-1 15H7L6 6m4 5v5m4-5v5",
+  close: "M6 6l12 12M6 18L18 6", plus: "M4 12H20M12 4V20",
+  import: "M12 15V3m-5 5 5-5 5 5M4 14v6h16v-6",
+  download: "M12 15V3m-5 7 5 5 5-5M4 15v5h16v-5",
+  list: "M9 6h12m-12 6h12M9 18h12M3 6h1m-1 6h1m-1 6h1",
+  laptop: "M4 16V4h16v12ZM2 19h20",
+  info: "M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 11v5M12 7.5v.1",
+  minus: "M5 12h14", edit: "M4 16 17 3l4 4-13 13H4Zm10-10 4 4",
+  eye: "M2 12q10-16 20 0-10 16-20 0Zm13 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z",
+  print: "M6 7V3h12v4M6 17H2V8h20v9h-4m-12-4h12v8H6Zm12-2h.1",
+  scan: "M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5m-6-3a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z",
+  search: "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6",
+};
+function icon(name) {
+  return `<svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[name]}"/></svg>`;
+}

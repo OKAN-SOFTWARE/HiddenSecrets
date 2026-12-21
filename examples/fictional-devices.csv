@@ -1,0 +1,4 @@
+Name,IP,MAC,Model,Services,Upload
+Porch-Cam,192.0.2.12,02:00:00:00:00:01,Video doorbell,"ONVIF, RTSP",
+Living room TV,192.0.2.21,02:00:00:00:00:02,TV,RTSP,
+My phone,192.0.2.37,02:00:00:00:00:07,Phone,,120 MB yesterday
